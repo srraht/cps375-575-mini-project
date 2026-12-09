@@ -1,0 +1,61 @@
+{
+  "total": 17000,
+  "per_source": {
+    "numina_synthetic_math": 3500,
+    "tulu_chat": 2000,
+    "opencode": 4000,
+    "tulu_if": 4000,
+    "numina_math": 3000,
+    "numina_amc_aime": 500
+  },
+  "filtering": {
+    "tulu_if": {
+      "scanned": 4004,
+      "dropped_too_long": 4,
+      "kept": 4000
+    },
+    "tulu_chat": {
+      "scanned": 2534,
+      "dropped_bad_format": 380,
+      "dropped_too_long": 154,
+      "kept": 2000
+    },
+    "numina_math": {
+      "scanned": 3040,
+      "dropped_overlap_math500": 24,
+      "dropped_bad_format": 16,
+      "kept": 3000
+    },
+    "numina_synthetic_math": {
+      "scanned": 3519,
+      "dropped_bad_format": 10,
+      "dropped_overlap_math500": 9,
+      "kept": 3500
+    },
+    "numina_amc_aime": {
+      "scanned": 1577,
+      "dropped_bad_format": 1077,
+      "kept": 500
+    },
+    "opencode": {
+      "scanned": 8536,
+      "dropped_bad_format": 4536,
+      "kept": 4000
+    }
+  },
+  "args": {
+    "n_if": 4000,
+    "n_chat": 2000,
+    "n_gsm8k": 0,
+    "n_math": 0,
+    "n_code": 4000,
+    "numina_mix": "math:3000,synthetic_math:3500,amc_aime:500",
+    "math_template_frac": 0.7,
+    "code_test_prompt_frac": 0.5,
+    "min_code_score": 1.0,
+    "code_scan_limit": 300000,
+    "max_tokens": 3072,
+    "seed": 42,
+    "out": "data/train_v2.jsonl"
+  }
+}

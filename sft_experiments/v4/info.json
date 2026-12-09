@@ -1,0 +1,91 @@
+{
+  "run_name": "v4a",
+  "base_model": "Qwen/Qwen3.5-9B-Base",
+  "renderer_name": "role_colon",
+  "data": "data/train_v4a.jsonl",
+  "num_train_examples": 20800,
+  "num_val_examples": 200,
+  "train_tokens_per_epoch": 10083850,
+  "total_steps": 650,
+  "args": {
+    "data": "data/train_v4a.jsonl",
+    "run_name": "v4a",
+    "epochs": 2,
+    "batch_size": 64,
+    "lr": 0.0002,
+    "warmup_steps": 5,
+    "rank": 32,
+    "max_length": 4096,
+    "val_size": 200,
+    "save_every": 50,
+    "seed": 42,
+    "publish": false
+  },
+  "checkpoints": [
+    {
+      "step": 50,
+      "path": "tinker://3aed0810-94c4-50e6-b251-776852b2b0f2:train:0/sampler_weights/v4a-step00050",
+      "val_loss": 0.6098512114004861
+    },
+    {
+      "step": 100,
+      "path": "tinker://3aed0810-94c4-50e6-b251-776852b2b0f2:train:0/sampler_weights/v4a-step00100",
+      "val_loss": 0.5996237881407671
+    },
+    {
+      "step": 150,
+      "path": "tinker://3aed0810-94c4-50e6-b251-776852b2b0f2:train:0/sampler_weights/v4a-step00150",
+      "val_loss": 0.5992029796268884
+    },
+    {
+      "step": 200,
+      "path": "tinker://3aed0810-94c4-50e6-b251-776852b2b0f2:train:0/sampler_weights/v4a-step00200",
+      "val_loss": 0.5933445510024759
+    },
+    {
+      "step": 250,
+      "path": "tinker://3aed0810-94c4-50e6-b251-776852b2b0f2:train:0/sampler_weights/v4a-step00250",
+      "val_loss": 0.5899320482391134
+    },
+    {
+      "step": 300,
+      "path": "tinker://3aed0810-94c4-50e6-b251-776852b2b0f2:train:0/sampler_weights/v4a-step00300",
+      "val_loss": 0.592178141859741
+    },
+    {
+      "step": 350,
+      "path": "tinker://3aed0810-94c4-50e6-b251-776852b2b0f2:train:0/sampler_weights/v4a-step00350",
+      "val_loss": 0.589103406764479
+    },
+    {
+      "step": 400,
+      "path": "tinker://3aed0810-94c4-50e6-b251-776852b2b0f2:train:0/sampler_weights/v4a-step00400",
+      "val_loss": 0.5927946581019836
+    },
+    {
+      "step": 450,
+      "path": "tinker://3aed0810-94c4-50e6-b251-776852b2b0f2:train:0/sampler_weights/v4a-step00450",
+      "val_loss": 0.5931133401151691
+    },
+    {
+      "step": 500,
+      "path": "tinker://3aed0810-94c4-50e6-b251-776852b2b0f2:train:0/sampler_weights/v4a-step00500",
+      "val_loss": 0.5935086071614744
+    },
+    {
+      "step": 550,
+      "path": "tinker://3aed0810-94c4-50e6-b251-776852b2b0f2:train:0/sampler_weights/v4a-step00550",
+      "val_loss": 0.591165563221138
+    },
+    {
+      "step": 600,
+      "path": "tinker://3aed0810-94c4-50e6-b251-776852b2b0f2:train:0/sampler_weights/v4a-step00600",
+      "val_loss": 0.5908264363388944
+    },
+    {
+      "step": 650,
+      "path": "tinker://3aed0810-94c4-50e6-b251-776852b2b0f2:train:0/sampler_weights/v4a-step00650",
+      "val_loss": 0.5894455659796315
+    }
+  ]
+}

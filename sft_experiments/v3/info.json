@@ -1,0 +1,81 @@
+{
+  "run_name": "v3",
+  "base_model": "Qwen/Qwen3.5-9B-Base",
+  "renderer_name": "role_colon",
+  "data": "data/train_v2.jsonl",
+  "num_train_examples": 16800,
+  "num_val_examples": 200,
+  "train_tokens_per_epoch": 8529381,
+  "total_steps": 524,
+  "args": {
+    "data": "data/train_v2.jsonl",
+    "run_name": "v3",
+    "epochs": 2,
+    "batch_size": 64,
+    "lr": 0.0002,
+    "warmup_steps": 5,
+    "rank": 32,
+    "max_length": 4096,
+    "val_size": 200,
+    "save_every": 50,
+    "seed": 42,
+    "publish": false
+  },
+  "checkpoints": [
+    {
+      "step": 50,
+      "path": "tinker://4cc94565-c557-5459-8dce-539ece1c1764:train:0/sampler_weights/v3-step00050",
+      "val_loss": 0.47042211143570856
+    },
+    {
+      "step": 100,
+      "path": "tinker://4cc94565-c557-5459-8dce-539ece1c1764:train:0/sampler_weights/v3-step00100",
+      "val_loss": 0.4660515089822374
+    },
+    {
+      "step": 150,
+      "path": "tinker://4cc94565-c557-5459-8dce-539ece1c1764:train:0/sampler_weights/v3-step00150",
+      "val_loss": 0.4589481236177542
+    },
+    {
+      "step": 200,
+      "path": "tinker://4cc94565-c557-5459-8dce-539ece1c1764:train:0/sampler_weights/v3-step00200",
+      "val_loss": 0.4550258589947263
+    },
+    {
+      "step": 250,
+      "path": "tinker://4cc94565-c557-5459-8dce-539ece1c1764:train:0/sampler_weights/v3-step00250",
+      "val_loss": 0.45552479728532036
+    },
+    {
+      "step": 300,
+      "path": "tinker://4cc94565-c557-5459-8dce-539ece1c1764:train:0/sampler_weights/v3-step00300",
+      "val_loss": 0.45844245790445376
+    },
+    {
+      "step": 350,
+      "path": "tinker://4cc94565-c557-5459-8dce-539ece1c1764:train:0/sampler_weights/v3-step00350",
+      "val_loss": 0.4586670195152651
+    },
+    {
+      "step": 400,
+      "path": "tinker://4cc94565-c557-5459-8dce-539ece1c1764:train:0/sampler_weights/v3-step00400",
+      "val_loss": 0.4578289408788896
+    },
+    {
+      "step": 450,
+      "path": "tinker://4cc94565-c557-5459-8dce-539ece1c1764:train:0/sampler_weights/v3-step00450",
+      "val_loss": 0.45718975068941775
+    },
+    {
+      "step": 500,
+      "path": "tinker://4cc94565-c557-5459-8dce-539ece1c1764:train:0/sampler_weights/v3-step00500",
+      "val_loss": 0.45660104274332874
+    },
+    {
+      "step": 524,
+      "path": "tinker://4cc94565-c557-5459-8dce-539ece1c1764:train:0/sampler_weights/v3-step00524",
+      "val_loss": 0.45662456244356175
+    }
+  ]
+}

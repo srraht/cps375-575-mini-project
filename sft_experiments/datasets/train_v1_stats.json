@@ -1,0 +1,53 @@
+{
+  "total": 15000,
+  "per_source": {
+    "opencode": 4000,
+    "tulu_chat": 2000,
+    "tulu_if": 4000,
+    "gsm8k": 3000,
+    "math_train": 2000
+  },
+  "filtering": {
+    "tulu_if": {
+      "scanned": 4016,
+      "dropped_too_long": 16,
+      "kept": 4000
+    },
+    "tulu_chat": {
+      "scanned": 2679,
+      "dropped_bad_format": 405,
+      "dropped_too_long": 274,
+      "kept": 2000
+    },
+    "gsm8k": {
+      "scanned": 3000,
+      "kept": 3000
+    },
+    "math_train": {
+      "scanned": 2018,
+      "dropped_overlap_math500": 14,
+      "dropped_too_long": 4,
+      "kept": 2000
+    },
+    "opencode": {
+      "scanned": 8537,
+      "dropped_bad_format": 4536,
+      "dropped_too_long": 1,
+      "kept": 4000
+    }
+  },
+  "args": {
+    "n_if": 4000,
+    "n_chat": 2000,
+    "n_gsm8k": 3000,
+    "n_math": 2000,
+    "n_code": 4000,
+    "math_template_frac": 0.7,
+    "code_test_prompt_frac": 0.5,
+    "min_code_score": 1.0,
+    "code_scan_limit": 300000,
+    "max_tokens": 2048,
+    "seed": 42,
+    "out": "data/train_v1.jsonl"
+  }
+}

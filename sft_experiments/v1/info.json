@@ -1,0 +1,51 @@
+{
+  "run_name": "v1",
+  "base_model": "Qwen/Qwen3.5-9B-Base",
+  "renderer_name": "role_colon",
+  "data": "data/train_v1.jsonl",
+  "num_train_examples": 14800,
+  "num_val_examples": 200,
+  "train_tokens_per_epoch": 5990140,
+  "total_steps": 231,
+  "args": {
+    "data": "data/train_v1.jsonl",
+    "run_name": "v1",
+    "epochs": 1,
+    "batch_size": 64,
+    "lr": 0.0002,
+    "warmup_steps": 5,
+    "rank": 32,
+    "max_length": 4096,
+    "val_size": 200,
+    "save_every": 50,
+    "seed": 42,
+    "publish": false
+  },
+  "checkpoints": [
+    {
+      "step": 50,
+      "path": "tinker://981666a4-86c4-5552-8eb2-a5393d6da468:train:0/sampler_weights/v1-step00050",
+      "val_loss": 0.5876011151390885
+    },
+    {
+      "step": 100,
+      "path": "tinker://981666a4-86c4-5552-8eb2-a5393d6da468:train:0/sampler_weights/v1-step00100",
+      "val_loss": 0.5724799568921629
+    },
+    {
+      "step": 150,
+      "path": "tinker://981666a4-86c4-5552-8eb2-a5393d6da468:train:0/sampler_weights/v1-step00150",
+      "val_loss": 0.5699733626331657
+    },
+    {
+      "step": 200,
+      "path": "tinker://981666a4-86c4-5552-8eb2-a5393d6da468:train:0/sampler_weights/v1-step00200",
+      "val_loss": 0.5677102662957434
+    },
+    {
+      "step": 231,
+      "path": "tinker://981666a4-86c4-5552-8eb2-a5393d6da468:train:0/sampler_weights/v1-step00231",
+      "val_loss": 0.5666761279251531
+    }
+  ]
+}
